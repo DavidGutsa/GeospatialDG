@@ -7,8 +7,8 @@ and generates visualizations and reports. Both counties process all available vo
 
 All spatial data uses EPSG:2264 (NAD83 / North Carolina State Plane coordinates in feet).
 
-Author: [Your Name]
-Date: [Current Date]
+Author: David Gutsa
+Date: 7/28/25
 """
 
 import pandas as pd
